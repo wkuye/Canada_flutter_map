@@ -14,7 +14,7 @@
 
 4) click on create and your key is created
 
-5) copy the key and paste it to the ApiKey constructor which is located at lib/constant/strings.dart e.g const Apikey = 'f70ae3df059b6f46';
+5) copy the key and paste it to the ApiKey constructor which is located at lib/constant/strings.dart e.g const Apikey = 'YOUR_PROTOMAPS_API_KEY';
 
 7) run your code
 

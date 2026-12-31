@@ -1,2 +1,1 @@
-const Apikey = 'f70ae3df059b6f46';
-
+const Apikey = 'YOUR_PROTOMAPS_API_KEY';
